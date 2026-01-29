@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readify | Explorer</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/explorer.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Readify</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="recommender.html">Recommender</a>
+        <a href="flow.html">Flow</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" type="button">&#9776;</button>
+    </div>
+    <nav class="container mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="reveal">Book Explorer</h1>
+      <p class="reveal">Browse curated campus-friendly reads and build your personal list.</p>
+
+      <div class="filters reveal">
+        <input id="searchInput" type="text" placeholder="Search by title or author">
+        <select id="genreFilter" title="Filter by genre">
+          <option value="all">All Genres</option>
+          <option value="Mystery">Mystery</option>
+          <option value="Fantasy">Fantasy</option>
+          <option value="Adventure">Adventure</option>
+          <option value="Science Fiction">Science Fiction</option>
+          <option value="Contemporary">Contemporary</option>
+          <option value="Thriller">Thriller</option>
+        </select>
+        <button id="clearFilters" class="btn btn-secondary" type="button">Clear Filters</button>
+      </div>
+
+      <div id="bookGrid" class="book-grid"></div>
+    </div>
+  </main>
+
+  <div id="modalOverlay" class="modal-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Book details">
+      <div class="modal-header">
+        <h2 id="modalTitle">Book Details</h2>
+        <button id="modalClose" class="btn btn-secondary" type="button">Close</button>
+      </div>
+      <div class="modal-media">
+        <img id="modalCover" src="assets/img/books/default.jpg" alt="Book cover image" loading="lazy" decoding="async">
+      </div>
+      <p id="modalSynopsis"></p>
+      <div class="modal-tags">
+        <span class="badge">Series Info</span>
+      </div>
+      <ul id="modalSeriesList"></ul>
+      <h3>Ratings & Reviews</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Reviewer</th>
+            <th>Rating</th>
+            <th>Comment</th>
+          </tr>
+        </thead>
+        <tbody id="modalReviewsBody"></tbody>
+      </table>
+      <button id="addToListBtn" class="btn btn-primary btn-spaced" type="button">Add to Reading List</button>
+    </div>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top" type="button">&uarr;</button>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-meta">
+      <small>© 2026 Readify.</small>
+
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/explorer.js"></script>
+</body>
+</html>

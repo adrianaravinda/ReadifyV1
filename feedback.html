@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readify | Feedback</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/feedback.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Readify</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="recommender.html">Recommender</a>
+        <a href="flow.html">Flow</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">☰</button>
+    </div>
+    <nav class="container mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container feedback-grid">
+      <div class="card reveal">
+        <h1>Feedback</h1>
+        <p>Help us improve Readify by sharing your thoughts.</p>
+        <form>
+          <label for="fbName">Name</label>
+          <input id="fbName" type="text" placeholder="Your name">
+
+          <label for="fbEmail">Email</label>
+          <input id="fbEmail" type="email" placeholder="you@campus.edu">
+
+          <label for="fbMessage">Message</label>
+          <textarea id="fbMessage" rows="5" placeholder="Share your ideas..."></textarea>
+
+          <button id="fbSubmit" class="btn btn-primary" type="submit">Send Feedback</button>
+        </form>
+        <div id="fbMsg"></div>
+      </div>
+
+      <div class="faq reveal">
+        <h2>FAQ</h2>
+        <div id="faqAccordion">
+          <div class="accordion-item" data-faq>
+            <div class="accordion-header">Is Readify free to use?<span>+</span></div>
+            <div class="accordion-body">Yes. Readify is a campus project built for students.</div>
+          </div>
+          <div class="accordion-item" data-faq>
+            <div class="accordion-header">Can I use my own book list?<span>+</span></div>
+            <div class="accordion-body">Absolutely. Add recommendations and completed books anytime.</div>
+          </div>
+          <div class="accordion-item" data-faq>
+            <div class="accordion-header">Does Readify work offline?<span>+</span></div>
+            <div class="accordion-body">Once loaded, Readify caches pages with its service worker.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-meta">
+      <small>© 2026 Readify.</small>
+
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/utils.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/feedback.js"></script>
+</body>
+</html>

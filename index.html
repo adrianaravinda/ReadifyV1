@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readify | Home</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Readify</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="recommender.html">Recommender</a>
+        <a href="flow.html">Flow</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">&#9776;</button>
+    </div>
+    <nav class="container mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container hero-grid reveal">
+        <div class="hero-content">
+          <h1>Readify makes reading feel effortless.</h1>
+          <p>Plan your next book, track your progress, and stay motivated with friendly campus-focused tools.</p>
+          <div class="badge">Designed for first-year students</div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="explorer.html">Explore Books</a>
+            <a class="btn btn-secondary" href="tracker.html">Track Progress</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero.png" alt="Reading illustration" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quotes-grid reveal">
+        <div class="quote-box">
+          <h2>Quote of the Moment</h2>
+          <p id="quoteText">Loading quote...</p>
+          <strong id="quoteAuthor"></strong>
+          <div id="quoteDots" class="quote-dots" role="navigation" aria-label="Quote navigation dots"></div>
+        </div>
+        <div class="quote-media">
+          <img src="images/quote-side.png" alt="Books and reading" class="quote-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card reveal">
+        <h2>Author of the Day</h2>
+        <h3 id="authorName">Loading author...</h3>
+        <p id="authorDesc"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card reveal">
+        <h2>Join the Readify Newsletter</h2>
+        <p>Get weekly reading prompts and campus-friendly tips.</p>
+        <div class="newsletter">
+          <input type="email" id="newsletterEmail" placeholder="you@campus.edu">
+          <button class="btn btn-primary" id="newsletterBtn">Subscribe</button>
+        </div>
+        <div id="newsletterMsg"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="reveal">Quick Links</h2>
+        <div class="quick-links">
+          <a class="card reveal" href="explorer.html">
+            <h3>Book Explorer</h3>
+            <p>Search, filter, and open detailed book cards.</p>
+          </a>
+          <a class="card reveal" href="tracker.html">
+            <h3>Progress Tracker</h3>
+            <p>Calculate completion and estimated finish time.</p>
+          </a>
+          <a class="card reveal" href="recommender.html">
+            <h3>Random Recommender</h3>
+            <p>Get surprise picks based on mood.</p>
+          </a>
+          <a class="card reveal" href="flow.html">
+            <h3>Reading Flow</h3>
+            <p>Cozy sounds and completed book log.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-meta">
+      <small>© 2026 Readify.</small>
+
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/utils.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

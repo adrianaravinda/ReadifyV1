@@ -1,0 +1,52 @@
+.recommender-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-3);
+}
+
+.rec-card {
+  border-left: 4px solid var(--primary);
+}
+
+.pick-again {
+  animation: wiggle 0.4s ease;
+}
+
+@keyframes wiggle {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(1deg);
+  }
+  50% {
+    transform: rotate(-1deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.reading-list {
+  margin-top: var(--space-2);
+  display: grid;
+  gap: var(--space-1);
+}
+
+@media (max-width: 1024px) {
+  .recommender-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .recommender-grid form .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .recommender-grid {
+    gap: var(--space-2);
+  }
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readify | Tracker</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/tracker.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Readify</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="recommender.html">Recommender</a>
+        <a href="flow.html">Flow</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">☰</button>
+    </div>
+    <nav class="container mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container tracker-grid">
+      <div class="card reveal">
+        <h1>Reading Progress Tracker</h1>
+        <p>Enter your current reading stats to see your completion rate.</p>
+        <form>
+          <label for="totalPages">Total pages</label>
+          <input id="totalPages" type="number" min="1" placeholder="e.g. 320">
+
+          <label for="pagesRead">Pages read so far</label>
+          <input id="pagesRead" type="number" min="0" placeholder="e.g. 120">
+
+          <label for="speedPerDay">Reading speed (pages/day)</label>
+          <input id="speedPerDay" type="number" min="1" placeholder="e.g. 20">
+
+          <button id="calcBtn" class="btn btn-primary" type="button">Calculate</button>
+          <button id="saveProgressBtn" class="btn btn-secondary" type="button">Save Progress</button>
+        </form>
+        <div id="trackerMsg"></div>
+      </div>
+
+      <div class="tracker-output reveal">
+        <div class="card">
+          <h2>Progress</h2>
+          <p id="percentText">0% completed</p>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <p id="finishEstimate">Estimated finish in 0 day(s).</p>
+        </div>
+        <div class="card">
+          <h3>Tip</h3>
+          <p>Consistency beats speed. Set a daily page goal that feels achievable.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-meta">
+      <small>© 2026 Readify.</small>
+
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/utils.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/tracker.js"></script>
+</body>
+</html>

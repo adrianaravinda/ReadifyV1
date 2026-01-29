@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readify | Flow</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/flow.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Readify</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="recommender.html">Recommender</a>
+        <a href="flow.html">Flow</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">&#9776;</button>
+    </div>
+    <nav class="container mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="reveal">Reading Flow</h1>
+      <p class="reveal">Stay focused with cozy sounds and track finished books.</p>
+
+      <div class="card reveal">
+        <h2>Cozy Sounds</h2>
+        <p id="nowPlaying">Pick a sound to begin.</p>
+        <div class="sound-controls">
+          <button id="soundRain" class="btn btn-primary">Rain</button>
+          <button id="soundCafe" class="btn btn-primary">Cafe</button>
+          <button id="soundForest" class="btn btn-primary">Forest</button>
+          <button id="soundStop" class="btn btn-secondary">Stop</button>
+        </div>
+        <small>Audio files are placeholders until added later.</small>
+      </div>
+
+      <div class="card reveal card-spaced">
+        <h2>Completed Books</h2>
+        <p id="completedSummary">You've completed 0 books so far.</p>
+        <small>Click the summary above to log a finished book.</small>
+        <div id="completedList" class="completed-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <button class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-meta">
+      <small>© 2026 Readify.</small>
+
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/utils.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/flow.js"></script>
+</body>
+</html>

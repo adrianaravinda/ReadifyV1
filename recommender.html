@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readify | Recommender</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/recommender.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Readify</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="recommender.html">Recommender</a>
+        <a href="flow.html">Flow</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">☰</button>
+    </div>
+    <nav class="container mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container recommender-grid">
+      <div class="card reveal">
+        <h1>Random Book Recommender</h1>
+        <p>Choose a vibe and we will surprise you with a campus-ready read.</p>
+        <form>
+          <label for="recGenre">Genre</label>
+          <select id="recGenre">
+            <option value="all">All Genres</option>
+            <option value="Mystery">Mystery</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Science Fiction">Science Fiction</option>
+            <option value="Contemporary">Contemporary</option>
+            <option value="Thriller">Thriller</option>
+          </select>
+
+          <label for="recLength">Length</label>
+          <select id="recLength">
+            <option value="all">Any length</option>
+            <option value="short">Short (under 300 pages)</option>
+            <option value="medium">Medium (300-400 pages)</option>
+            <option value="long">Long (400+ pages)</option>
+          </select>
+
+          <button id="recommendBtn" class="btn btn-primary" type="button">Recommend</button>
+          <button id="pickAgainBtn" class="btn btn-secondary" type="button">Pick Again</button>
+          <button id="saveRecBtn" class="btn btn-secondary" type="button">Save to Reading List</button>
+        </form>
+      </div>
+
+      <div class="card rec-card reveal">
+        <h2>Today's Pick</h2>
+        <h3 id="recTitle">Loading...</h3>
+        <p id="recAuthor"></p>
+        <small id="recMeta"></small>
+        <div class="reading-list" id="readingList"></div>
+      </div>
+    </div>
+  </main>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="explorer.html">Explorer</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="recommender.html">Recommender</a>
+      <a href="flow.html">Flow</a>
+      <a href="feedback.html">Feedback</a>
+    </div>
+    <div class="footer-meta">
+      <small>© 2026 Readify.</small>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/recommender.js"></script>
+</body>
+</html>
